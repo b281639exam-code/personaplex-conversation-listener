@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this corpus or listener, please cite the accompanying dissertation."
+title: "PersonaPlex conversation listener"
+type: dataset
+authors:
+  - family-names: B281639
+year: 2026
+repository-code: "https://github.com/b281639exam-code/personaplex-conversation-listener"
+url: "https://b281639exam-code.github.io/personaplex-conversation-listener/"
+preferred-citation:
+  type: thesis
+  title: "Auxiliary Adaptation of Full-Duplex Speech Models for Conversational Coordination"
+  authors:
+    - family-names: B281639
+  year: 2026
+  institution:
+    name: "University of Edinburgh"
