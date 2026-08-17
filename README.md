@@ -39,7 +39,7 @@ The recordings are synthetic research outputs, not recordings of human conversat
 ```text
 .
 ├── index.html     # Self-contained listener, metadata, and transcripts
-└── audio/         # Stereo AAC recordings, organised by scenario and matched block
+└── audio/         # AAC recordings, organised by scenario and matched block
 ```
 
 The site is static: it has no backend, tracking, analytics, or data collection.
